@@ -546,7 +546,9 @@
 .editorial-top { position: fixed; right: clamp(0.75rem, 2vw, 2rem); bottom: 0.75rem; z-index: 40; display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; min-width: 48px; min-height: 48px; padding: 0.5rem; font-size: 0.875rem; line-height: 1.5; font-weight: 500; color: #fff; mix-blend-mode: difference; text-decoration: none; }
 .editorial-top .motion-arrow { margin-left: 0; }
 .editorial-top:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-.editorial-top:hover, .editorial-top:focus-visible { text-decoration: underline; text-underline-offset: 0.35em; }
+.editorial-top-label { position: relative; display: inline-flex; align-items: center; gap: 0.35rem; }
+.editorial-top-label::after { content: ''; position: absolute; inset-inline: 0; bottom: -0.1em; height: 1px; background: currentColor; opacity: 0; }
+.editorial-top:hover .editorial-top-label::after, .editorial-top:focus-visible .editorial-top-label::after { opacity: 1; }
 @media (max-width: 30rem) {
   .contact-invitation { margin-left: 0; }
   .footer-shell { display: grid; grid-template-columns: 1fr; gap: 1rem; }

@@ -19,7 +19,9 @@ function BackToTop() {
     <a href="#top" aria-label="Back to top" onClick={returnFocus}
       tabIndex={isVisible ? undefined : -1} aria-hidden={!isVisible}
       className={`back-to-top editorial-top ${isVisible ? 'is-visible' : ''}`}>
-      Top <span aria-hidden="true" className="motion-arrow arrow-up">↑</span>
+      <span className="editorial-top-label">
+        Top <span aria-hidden="true" className="motion-arrow arrow-up">↑</span>
+      </span>
     </a>
   )
 }
