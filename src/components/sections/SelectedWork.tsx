@@ -5,12 +5,11 @@ import { useSelectedWorkMotion } from '../../hooks/useSelectedWorkMotion'
 
 // A deliberately short first read; full technical detail lives in projects.ts.
 const summaries = [
-  { description: 'Personal finance, with context. Track transactions and budgets, then explore your financial data with a streaming AI assistant.', stack: 'React · TypeScript · Fastify · PostgreSQL · Claude AI', highlights: ['Real-time AI responses via Server-Sent Events.', 'Shared Zod schemas and types across a Turborepo monorepo.'] },
+  { description: 'From a short brand brief to three finished Instagram posts. Recept Studio analyzes the brand, plans the content, then produces a carousel, an image and a reel, with Anthropic and image/video API integrations.', stack: 'Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API · Image/Video APIs', highlights: ['Each pipeline phase is persisted, so workflows can resume from any stage.', 'Demo for GymBeam Hrvatska: product facts are extracted from structured page data and validated in code.'] },
+  { description: 'Personal finance, with context. Track transactions, budgets and savings goals, then ask the Claude AI assistant questions and get insights streamed from your own financial data.', stack: 'React · TypeScript · Fastify · PostgreSQL · Claude AI', highlights: ['AI assistant powered by Claude, with personalized insights based on your transactions, budgets and goals.', 'Real-time AI responses via Server-Sent Events.', 'Shared Zod schemas and types across a Turborepo monorepo.'] },
   { description: 'An enterprise-style HR workspace built around reusable interfaces, responsive workflows and accessible employee experiences.', stack: 'React · TypeScript · SCSS · Vitest · Playwright', highlights: ['Feature-based architecture with reusable UI components.', 'Unit, integration and end-to-end coverage with GitHub Actions CI.'] },
   { description: 'Employee records and browser-native screen recording in one full-stack application.', stack: 'React · TypeScript · Express 5 · SQLite · Zod', highlights: ['Runtime validation from API requests to database rows.', 'Native screen capture and recording with lifecycle cleanup.'] },
 ] as const
-
-const dimensions = [[[1919, 1079]], [[1919, 951], [498, 950]], [[1919, 1025], [1919, 1032]]] as const
 
 function SelectedWork() {
   const sectionRef = useRef<HTMLElement>(null)
@@ -20,7 +19,7 @@ function SelectedWork() {
       <div className="work-shell">
         <header className="work-intro">
           <h2 id="work-heading" className="work-heading"><span data-work-heading>Selected</span><span data-work-heading>Work</span></h2>
-          <p className="work-intro-note">Projects where I explore frontend engineering, full-stack architecture and product development.</p>
+          <p className="work-intro-note">Projects where I build AI-powered products, full-stack architecture and thoughtful interfaces.</p>
         </header>
         {projects.map((project, index) => (
           <article key={project.id} data-work-project className={`work-project work-project-${project.id}`} aria-labelledby={`project-${project.id}`}>
@@ -32,7 +31,7 @@ function SelectedWork() {
             <div className="work-images">
               {project.images.map((image, imageIndex) => (
                 <div key={image.src} data-work-visual data-work-drift={imageIndex ? '-56' : '-24'} className={`work-visual work-image-${imageIndex + 1}`}>
-                  <ProjectVisual src={image.src} alt={image.alt} width={dimensions[index][imageIndex]?.[0]} height={dimensions[index][imageIndex]?.[1]} phone={project.id === 'peopleops' && imageIndex === 1} />
+                  <ProjectVisual src={image.src} alt={image.alt} width={image.width} height={image.height} phone={project.id === 'peopleops' && imageIndex === 1} />
                 </div>
               ))}
             </div>

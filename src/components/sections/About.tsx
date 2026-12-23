@@ -3,6 +3,10 @@ import { useAboutMotion } from '../../hooks/useAboutMotion'
 
 const toolkitGroups = [
   {
+    name: 'AI & LLM',
+    technologies: ['AI & LLM Workflows', 'Anthropic API (Claude)', 'LLM-Powered Products', 'Streaming AI (Server-Sent Events)', 'Multi-Stage Resumable AI Pipelines', 'Image/Video API Integrations'],
+  },
+  {
     name: 'FRONTEND',
     technologies: ['React', 'TypeScript', 'JavaScript', 'React Router', 'HTML5', 'CSS / SCSS', 'Tailwind CSS', 'Material UI'],
   },
@@ -57,7 +61,7 @@ function About() {
         <header className="about-intro">
           <p className="about-eyebrow">About / Approach</p>
           <h2 id="about-heading" className="about-display"><span data-about-display>How </span><span data-about-display>I build</span></h2>
-          <p className="about-personal">I'm a frontend-focused Full-Stack Developer based in Belgrade, Serbia, with professional experience building enterprise B2B SaaS applications.</p>
+          <p className="about-personal">I'm a Full-Stack &amp; AI Product Engineer based in Belgrade, Serbia, with professional experience building enterprise B2B SaaS applications.</p>
         </header>
 
         <ol className="about-principles">
@@ -93,12 +97,12 @@ function About() {
           <ul>
             <li>
               <h4>Master of Science in Information Technology</h4>
-              <p>Part-time · 2021 — Present</p>
+              <p>Part-time · 2021 to Present</p>
               <p>Information Technology School, Belgrade</p>
             </li>
             <li>
               <h4>Bachelor of Science in Information Technology</h4>
-              <p>2014 — 2018</p>
+              <p>2014 to 2018</p>
               <p>Information Technology School, Belgrade</p>
             </li>
           </ul>

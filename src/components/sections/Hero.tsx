@@ -11,7 +11,7 @@ function Hero() {
       <div className="hero-shell">
         <div data-hero-identity className="hero-identity">
           <p className="hero-location">Belgrade, Serbia</p>
-          <p className="hero-role">Frontend-focused Full-Stack Developer</p>
+          <p className="hero-role">Full-Stack &amp; AI Product Engineer</p>
         </div>
 
         <p data-hero-name className="hero-name">Milan <span>Stanojević</span></p>
@@ -25,9 +25,9 @@ function Hero() {
         <div className="hero-bottom">
           <div className="hero-intro">
             <p data-hero-detail className="hero-description">
-              React and TypeScript developer with 4 years of professional experience
-              building enterprise web applications, reusable UI systems and
-              full-stack product features.
+              Full-Stack &amp; AI Product Engineer with 4+ years of experience
+              shipping customer-facing products end to end, including LLM-powered
+              workflows and Anthropic API integrations.
             </p>
             <div data-hero-detail className="hero-actions">
               <a href="#work" className="editorial-link">
@@ -39,28 +39,28 @@ function Hero() {
             </div>
             <p data-hero-detail className="hero-availability">
               <span aria-hidden="true" className="hero-status-dot" />
-              Open to Frontend &amp; Full-Stack opportunities
+              Open to Full-Stack &amp; AI Product Engineering opportunities
             </p>
           </div>
 
           <div data-hero-detail className="hero-project-wrap">
             <figure data-hero-drift className="hero-project">
               <div className="hero-project-image">
-                <ProjectVisual src="/projects/fluxo/dashboard.png" width={1919} height={1079}
-                  alt="Fluxo personal finance dashboard" priority />
+                <ProjectVisual src="/projects/recept-studio/results.png" width={1200} height={627}
+                  alt="Recept Studio showing three finished Instagram posts for the GymBeam Hrvatska demo" priority />
               </div>
               <figcaption className="hero-project-caption">
                 <div>
                   <p className="hero-project-label">Featured project</p>
-                  <p className="hero-project-title">Fluxo <span>Full-Stack + AI</span></p>
+                  <p className="hero-project-title">Recept Studio <span>AI Product</span></p>
                 </div>
-                <p className="hero-project-tech">React · TypeScript · Fastify · PostgreSQL</p>
+                <p className="hero-project-tech">Next.js · React 19 · TypeScript · Anthropic API</p>
               </figcaption>
             </figure>
           </div>
         </div>
 
-        <p data-hero-detail className="hero-toolkit">React · TypeScript · UI Engineering · Full-Stack</p>
+        <p data-hero-detail className="hero-toolkit">TypeScript · React · Node.js · .NET · AI &amp; LLM Workflows</p>
       </div>
     </section>
   )

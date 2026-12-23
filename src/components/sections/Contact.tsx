@@ -11,7 +11,7 @@ function Contact() {
         <h2 id="contact-heading" className="contact-display"><span data-contact-display>Contact</span></h2>
         <div data-contact-reveal className="contact-invitation">
           <p>Let's build something thoughtful.</p>
-          <p className="contact-support">Interested in frontend and full-stack opportunities.</p>
+          <p className="contact-support">Interested in full-stack and AI product engineering opportunities.</p>
         </div>
         <div data-contact-reveal className="contact-actions">
           <a href="mailto:milan@milan-stanojevic.com" className="editorial-link contact-email">

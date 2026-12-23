@@ -1,12 +1,18 @@
-﻿# Milan Stanojević — Developer Portfolio
+# Milan Stanojević, Developer Portfolio
 
-A personal developer portfolio showcasing my frontend-focused full-stack experience, selected projects and professional background.
+A personal developer portfolio showcasing my full-stack and AI product engineering experience, selected projects and professional background.
 
 ## Overview
 
-The site presents selected full-stack/frontend projects, professional experience, a technical toolkit, education, contact links and a downloadable CV.
+The site presents selected AI and full-stack projects, professional experience, a technical toolkit, education, contact links and a downloadable CV.
 
 ## Featured Projects
+
+### Recept Studio
+
+AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (carousel, image and reel), with Anthropic and image/video API integrations. Demo for GymBeam Hrvatska. No public production URL.
+
+[Source](https://github.com/milan-stanojevic-rs/gymbeam-recept)
 
 ### Fluxo
 

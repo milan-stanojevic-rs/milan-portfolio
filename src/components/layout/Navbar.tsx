@@ -66,7 +66,7 @@ function Navbar() {
         <a
           href="#top"
           onClick={closeMenu}
-          aria-label="Milan Stanojević portfolio — back to top"
+          aria-label="Milan Stanojević portfolio, back to top"
           className="justify-self-start py-2 text-xl font-semibold tracking-tighter no-underline"
         >
           MS.

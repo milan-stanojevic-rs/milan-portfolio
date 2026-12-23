@@ -4,7 +4,7 @@ import { useExperienceMotion } from '../../hooks/useExperienceMotion'
 const roles = [
   {
     id: 'intern', chapter: '01', label: 'Intern',
-    title: 'Software Development Intern', period: 'Jul 2022 — Nov 2022',
+    title: 'Software Development Intern', period: 'Jul 2022 to Nov 2022',
     summary: 'Started with internal application workflows, resolving UI and data-management issues.',
     highlights: [
       'Assisted with internal UI forms and documentation-related features.',
@@ -15,7 +15,7 @@ const roles = [
   },
   {
     id: 'junior', chapter: '02', label: 'Junior',
-    title: 'Junior Full-Stack Developer', period: 'Nov 2022 — Aug 2024',
+    title: 'Junior Full-Stack Developer', period: 'Nov 2022 to Aug 2024',
     summary: 'Built responsive React interfaces, reusable forms and API integrations across enterprise HR applications.',
     highlights: [
       'Developed reusable inputs, dropdowns, modals and form controls.',
@@ -26,7 +26,7 @@ const roles = [
   },
   {
     id: 'medior', chapter: '03', label: 'Medior',
-    title: 'Medior Full-Stack Developer', period: 'Aug 2024 — Feb 2026',
+    title: 'Medior Full-Stack Developer', period: 'Aug 2024 to Feb 2026',
     summary: 'Developed enterprise React and TypeScript features for HR and payroll SaaS, with a focus on reusable UI architecture and complex workflows.',
     highlights: [
       'Built responsive interfaces with Material UI and SCSS from Figma specifications and shared design-system guidelines.',
@@ -54,7 +54,7 @@ function Experience() {
 
         <div className="experience-company">
           <div>
-            <p className="experience-eyebrow">2022 — 2026</p>
+            <p className="experience-eyebrow">2022 to 2026</p>
             <h3>Paycor</h3>
             <p className="experience-company-sector">B2B HR &amp; Payroll SaaS</p>
           </div>
