@@ -31,7 +31,7 @@ const toolkitGroups = [
 const principles = [
   {
     id: 'architecture', number: '01', title: 'UI architecture',
-    copy: 'I build reusable React components around clear state boundaries and maintainable frontend structure. Shared UI patterns and design-system thinking keep complex interfaces consistent.',
+    copy: 'I build reusable React components around clear state boundaries and a maintainable UI structure. Shared UI patterns and design-system thinking keep complex interfaces consistent.',
     annotation: 'Components / State / Design systems',
   },
   {
@@ -46,8 +46,8 @@ const principles = [
   },
   {
     id: 'full-stack', number: '04', title: 'Full-stack thinking',
-    copy: 'I follow a feature beyond the frontend: through the API, backend logic and persistence, to delivery. Independent projects let me explore those connections with Node.js, Fastify, PostgreSQL, browser Media APIs and AI integrations.',
-    annotation: 'Frontend → API → Backend → Persistence → Delivery',
+    copy: 'I follow a feature end to end: through the interface, the API, backend logic and persistence, to delivery. Independent projects let me explore those connections with Node.js, Fastify, PostgreSQL, browser Media APIs and AI integrations.',
+    annotation: 'UI → API → Backend → Persistence → Delivery',
   },
 ]
 

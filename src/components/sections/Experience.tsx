@@ -27,10 +27,10 @@ const roles = [
   {
     id: 'medior', chapter: '03', label: 'Medior',
     title: 'Medior Full-Stack Developer', period: 'Aug 2024 to Feb 2026',
-    summary: 'Developed enterprise React and TypeScript features for HR and payroll SaaS, with a focus on reusable UI architecture and complex workflows.',
+    summary: 'Developed enterprise HR and payroll SaaS features end to end, with React and TypeScript interfaces and ASP.NET Core APIs.',
     highlights: [
       'Built responsive interfaces with Material UI and SCSS from Figma specifications and shared design-system guidelines.',
-      'Integrated frontend features with REST and GraphQL APIs.',
+      'Used GraphQL and REST APIs, keeping backend service contracts and frontend data models aligned.',
       'Wrote and maintained unit, integration and end-to-end tests using Jest, React Testing Library and Playwright.',
     ],
     technologies: 'React · TypeScript · MUI · SCSS · REST · GraphQL · Jest · Playwright · ASP.NET Core · SQL Server',
@@ -59,7 +59,7 @@ function Experience() {
             <p className="experience-company-sector">B2B HR &amp; Payroll SaaS</p>
           </div>
           <div className="experience-company-story">
-            <p>Professional experience building enterprise HR and payroll software, with a strong focus on React, TypeScript and frontend engineering.</p>
+            <p>Professional experience building enterprise HR and payroll software end to end, across React and TypeScript interfaces and C# / ASP.NET Core APIs.</p>
             <nav aria-label="Career progression" className="experience-progression">
               {roles.map((role, index) => (
                 <span key={role.id}>
