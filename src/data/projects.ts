@@ -1,42 +1,46 @@
 // Full factual project information retained for future case studies.
 export const projects = [
   {
-    "id": "recept",
+    "id": "studioops",
     "number": "01",
-    "name": "Recept Studio",
-    "subtitle": "AI Content Workflow: Brand Brief to Instagram Posts",
-    "description": "A Next.js, React 19 and TypeScript web application and CLI with PostgreSQL that turns a short brand brief into three Instagram posts: a carousel, an image and a reel.",
-    "stack": "Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API (Claude) · Image/Video APIs · Vitest · Docker Compose",
+    "name": "StudioOps Copilot",
+    "subtitle": "AI Release Readiness Platform",
+    "description": "Full-stack TypeScript and AI release readiness platform that turns unstructured launch briefs into validated tasks, evaluates deterministic readiness checks with explicit approval gates, and streams context-aware Copilot recommendations over SSE. Built with React 19, Fastify, PostgreSQL, Prisma 7, Zod 4, and the Anthropic Claude SDK (live Claude + deterministic DEMO mode), packaged with Docker, 73 automated unit and PostgreSQL integration tests in GitHub Actions CI, and deployed on Railway.",
+    "stack": "TypeScript · React 19 · Fastify · PostgreSQL · Prisma · Anthropic SDK · Docker · Railway",
     "highlights": [
       {
         "title": "AI WORKFLOW",
-        "description": "Multi-stage workflow that analyzes the brand, plans the content and produces a carousel, an image and a reel."
+        "description": "Unstructured launch briefs are extracted into validated tasks, with live Claude and a deterministic DEMO mode."
       },
       {
-        "title": "RESUMABLE PHASES",
-        "description": "Each pipeline phase is persisted, so workflows can resume from any stage."
+        "title": "READINESS CHECKS",
+        "description": "Deterministic readiness checks run against explicit rules, and approval gates keep AI output from becoming a title until a person reviews it."
       },
       {
-        "title": "FACT CHECKING",
-        "description": "Demo for GymBeam Hrvatska: product facts are extracted from structured page data and validated in code."
+        "title": "COPILOT STREAMING",
+        "description": "Context-aware Copilot recommendations stream over Server-Sent Events."
       }
     ],
     "links": [
       {
-        "href": "https://github.com/milan-stanojevic-rs/gymbeam-recept",
+        "href": "https://studioops-copilot-production.up.railway.app",
+        "label": "Live App"
+      },
+      {
+        "href": "https://github.com/milan-stanojevic-rs/studioops-copilot",
         "label": "GitHub"
       }
     ],
     "images": [
       {
-        "src": "/projects/recept-studio/results.png",
-        "alt": "Recept Studio showing three finished Instagram posts for the GymBeam Hrvatska demo: a carousel, a reel and an image",
-        "width": 1200,
-        "height": 627
+        "src": "/projects/studioops-copilot/dashboard.png",
+        "alt": "StudioOps Copilot dashboard showing title readiness, open blockers and the launch runway",
+        "width": 2880,
+        "height": 1800
       },
       {
-        "src": "/projects/recept-studio/brief.png",
-        "alt": "Recept Studio new brief screen with the recipe phases from brief and brand analysis to plan, production, quality check and delivery",
+        "src": "/projects/studioops-copilot/copilot.png",
+        "alt": "StudioOps Copilot panel answering which titles are blocked, with citations checked against the database",
         "width": 2880,
         "height": 1800
       }
@@ -89,8 +93,50 @@ export const projects = [
     ]
   },
   {
-    "id": "peopleops",
+    "id": "recept",
     "number": "03",
+    "name": "Recept Studio",
+    "subtitle": "AI Content Workflow: Brand Brief to Instagram Posts",
+    "description": "A Next.js, React 19 and TypeScript web application and CLI with PostgreSQL that turns a short brand brief into three Instagram posts: a carousel, an image and a reel.",
+    "stack": "Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API (Claude) · Image/Video APIs · Vitest · Docker Compose",
+    "highlights": [
+      {
+        "title": "AI WORKFLOW",
+        "description": "Multi-stage workflow that analyzes the brand, plans the content and produces a carousel, an image and a reel."
+      },
+      {
+        "title": "RESUMABLE PHASES",
+        "description": "Each pipeline phase is persisted, so workflows can resume from any stage."
+      },
+      {
+        "title": "FACT CHECKING",
+        "description": "Demo for GymBeam Hrvatska: product facts are extracted from structured page data and validated in code."
+      }
+    ],
+    "links": [
+      {
+        "href": "https://github.com/milan-stanojevic-rs/gymbeam-recept",
+        "label": "GitHub"
+      }
+    ],
+    "images": [
+      {
+        "src": "/projects/recept-studio/results.png",
+        "alt": "Recept Studio showing three finished Instagram posts for the GymBeam Hrvatska demo: a carousel, a reel and an image",
+        "width": 1200,
+        "height": 627
+      },
+      {
+        "src": "/projects/recept-studio/brief.png",
+        "alt": "Recept Studio new brief screen with the recipe phases from brief and brand analysis to plan, production, quality check and delivery",
+        "width": 2880,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "peopleops",
+    "number": "04",
     "name": "PeopleOps Admin Portal",
     "subtitle": "Enterprise People Operations Dashboard",
     "description": "A responsive React and TypeScript admin application inspired by real-world HR and People Operations workflows, focused on reusable UI architecture, accessibility, responsive design and testing.",
@@ -136,7 +182,7 @@ export const projects = [
   },
   {
     "id": "employee",
-    "number": "04",
+    "number": "05",
     "name": "Employee Management",
     "subtitle": "Full-Stack Employee Management & Screen Recording",
     "description": "A full-stack React and Express application for managing employee records, with SQLite persistence, runtime validation and browser-native screen sharing and recording.",

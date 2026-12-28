@@ -8,17 +8,23 @@ The site presents selected AI and full-stack projects, professional experience, 
 
 ## Featured Projects
 
-### Recept Studio
+### StudioOps Copilot
 
-AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (carousel, image and reel), with Anthropic and image/video API integrations. Demo for GymBeam Hrvatska. No public production URL.
+Full-stack TypeScript and AI release readiness platform that turns unstructured launch briefs into validated tasks, evaluates deterministic readiness checks with explicit approval gates, and streams context-aware Copilot recommendations over SSE. Built with React 19, Fastify, PostgreSQL, Prisma 7, Zod 4, and the Anthropic Claude SDK (live Claude + deterministic DEMO mode), packaged with Docker, 73 automated unit and PostgreSQL integration tests in GitHub Actions CI, and deployed on Railway.
 
-[Source](https://github.com/milan-stanojevic-rs/gymbeam-recept)
+[Live](https://studioops-copilot-production.up.railway.app) · [Source](https://github.com/milan-stanojevic-rs/studioops-copilot)
 
 ### Fluxo
 
 AI-powered personal finance platform built with React 19, TypeScript, Redux Toolkit / RTK Query, Fastify, Prisma and PostgreSQL. Includes JWT authentication and an AI assistant with Server-Sent Events.
 
 [Live](https://fluxo-milan.vercel.app) · [Source](https://github.com/milan-stanojevic-rs/fluxo)
+
+### Recept Studio
+
+AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (carousel, image and reel), with Anthropic and image/video API integrations. Demo for GymBeam Hrvatska. No public production URL.
+
+[Source](https://github.com/milan-stanojevic-rs/gymbeam-recept)
 
 ### PeopleOps Admin Portal
 

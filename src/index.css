@@ -557,21 +557,21 @@
   .editorial-top { color: LinkText; mix-blend-mode: normal; }
   .editorial-top:focus-visible { outline-color: Highlight; }
 }
-/* AI focus: Recept Studio leads, Fluxo pairs its dashboard with the Claude AI assistant. */
-.work-project-recept h3 { font-family: var(--font-display); font-style: italic; font-size: clamp(4.2rem, 12vw, 11rem); letter-spacing: -0.05em; }
-.work-project-recept .work-subtitle { margin-top: 1.75rem; }
-.work-project-recept .work-images, .work-project-fluxo .work-images { display: grid; gap: 2rem; }
-.work-project-recept .work-image-2 { width: 86%; margin-left: auto; }
+/* AI focus: StudioOps Copilot leads, Fluxo pairs its dashboard with the Claude AI assistant. */
+.work-project-studioops h3, .work-project-recept h3 { font-family: var(--font-display); font-style: italic; font-size: clamp(4.2rem, 12vw, 11rem); letter-spacing: -0.05em; }
+.work-project-studioops .work-subtitle, .work-project-recept .work-subtitle { margin-top: 1.75rem; }
+.work-project-studioops .work-images, .work-project-recept .work-images, .work-project-fluxo .work-images { display: grid; gap: 2rem; }
+.work-project-studioops .work-image-2, .work-project-recept .work-image-2 { width: 86%; margin-left: auto; }
 .work-project-fluxo .work-image-2 { width: 62%; max-width: 20rem; margin-left: auto; }
 @media (min-width: 64rem) {
-  .work-project-recept .work-project-heading { margin-left: 0; margin-bottom: 5rem; }
-  .work-project-recept .work-subtitle { margin-left: 25%; margin-top: 1.25rem; }
-  .work-project-recept .work-images { perspective: 1600px; }
-  .work-project-recept .work-image-1 { width: 94%; margin-left: auto; }
-  .work-project-recept .work-image-1 .project-object { transform: rotateY(-5deg) rotateZ(-1deg); }
-  .work-project-recept .work-image-2 { width: 46%; margin: 3rem 0 0 0; }
-  .work-project-recept .work-image-2 .project-object { transform: rotateZ(1.5deg); }
-  .work-project-recept .work-copy { width: 72%; margin: 6rem auto 0 5%; }
+  .work-project-studioops .work-project-heading, .work-project-recept .work-project-heading { margin-left: 0; margin-bottom: 5rem; }
+  .work-project-studioops .work-subtitle, .work-project-recept .work-subtitle { margin-left: 25%; margin-top: 1.25rem; }
+  .work-project-studioops .work-images, .work-project-recept .work-images { perspective: 1600px; }
+  .work-project-studioops .work-image-1, .work-project-recept .work-image-1 { width: 94%; margin-left: auto; }
+  .work-project-studioops .work-image-1 .project-object, .work-project-recept .work-image-1 .project-object { transform: rotateY(-5deg) rotateZ(-1deg); }
+  .work-project-studioops .work-image-2, .work-project-recept .work-image-2 { width: 46%; margin: 3rem 0 0 0; }
+  .work-project-studioops .work-image-2 .project-object, .work-project-recept .work-image-2 .project-object { transform: rotateZ(1.5deg); }
+  .work-project-studioops .work-copy, .work-project-recept .work-copy { width: 72%; margin: 6rem auto 0 5%; }
   .work-project-fluxo .work-images { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 23%); gap: 3rem; align-items: start; width: 100%; margin: 0; perspective: 1600px; }
   .work-project-fluxo .work-image-1 .project-object { transform: rotateY(4deg) rotateZ(-1deg); }
   .work-project-fluxo .work-image-2 { width: auto; margin: 5rem 0 0 0; }
@@ -580,9 +580,10 @@
   .work-project-fluxo h3 { font-size: clamp(5rem, 11vw, 10rem); }
 }
 @media (max-width: 63.999rem) {
-  .work-project-recept .work-image-2, .work-project-fluxo .work-image-2 { width: 92%; }
+  .work-project-studioops .work-image-2, .work-project-recept .work-image-2, .work-project-fluxo .work-image-2 { width: 92%; }
 }
 @media (max-width: 30rem) {
+  .work-project-studioops h3 { font-size: 14vw; }
   .work-project-recept h3 { font-size: 19vw; }
-  .work-project-recept .work-image-2, .work-project-fluxo .work-image-2 { width: 100%; }
+  .work-project-studioops .work-image-2, .work-project-recept .work-image-2, .work-project-fluxo .work-image-2 { width: 100%; }
 }

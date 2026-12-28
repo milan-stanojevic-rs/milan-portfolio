@@ -46,15 +46,15 @@ function Hero() {
           <div data-hero-detail className="hero-project-wrap">
             <figure data-hero-drift className="hero-project">
               <div className="hero-project-image">
-                <ProjectVisual src="/projects/fluxo/dashboard.png" width={1919} height={1079}
-                  alt="Fluxo personal finance dashboard" priority />
+                <ProjectVisual src="/projects/studioops-copilot/dashboard.png" width={2880} height={1800}
+                  alt="StudioOps Copilot release readiness dashboard" priority />
               </div>
               <figcaption className="hero-project-caption">
                 <div>
                   <p className="hero-project-label">Featured project</p>
-                  <p className="hero-project-title">Fluxo <span>Full-Stack + AI</span></p>
+                  <p className="hero-project-title">StudioOps Copilot <span>Full-Stack + AI</span></p>
                 </div>
-                <p className="hero-project-tech">React · TypeScript · Fastify · PostgreSQL</p>
+                <p className="hero-project-tech">TypeScript · React 19 · Fastify · PostgreSQL</p>
               </figcaption>
             </figure>
           </div>
